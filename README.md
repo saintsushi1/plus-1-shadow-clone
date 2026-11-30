@@ -1,4 +1,4 @@
-[# plus-1-shadow-clone](https://www.roblox.com/games/117610051539262/Kick-Hatch
+https://www.roblox.com/games/117610051539262/Kick-Hatch
 
 # Kick & Hatch!
 ## Core Objective
